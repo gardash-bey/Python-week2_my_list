@@ -1,0 +1,37 @@
+Here is a README for your my_list.py script:
+
+# my_list.py
+
+This script demonstrates basic list operations in Python.
+
+## Operations Performed
+
+1. **Create an empty list** called `my_list`.
+2. **Append elements**: 10, 20, 30, 40.
+3. **Insert** the value 15 at the second position (index 1).
+4. **Extend** the list with another list: `[50, 60, 70]`.
+5. **Remove** the last element from the list.
+6. **Sort** the list in ascending order.
+7. **Find and print** the index of the value 30 in the list.
+
+## Output
+
+The script prints the index of the value 30 after all operations are performed.
+
+## How to Run
+
+Run the script using Python 3.x:
+
+```powershell
+python my_list.py
+```
+
+## Example Output
+
+```
+Index of 30: 3
+```
+
+---
+
+This script is useful for learning and practicing basic list manipulations in Python.
